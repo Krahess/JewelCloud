@@ -2,7 +2,7 @@
   "version": 1,
   "queue_card_gap_dp": 16,
   "queue_card_corner_radius_dp": 28,
-  "next_song_cover_corner_radius_dp": 12,
+  "next_song_cover_corner_radius_dp": 28,
   "mini_cover_corner_radius_dp": 28,
   "up_next_visible": true
 }
