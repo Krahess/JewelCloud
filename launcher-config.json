@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "qsb_height_dp": 52,
+  "qsb_star_size_dp": 52,
+  "qsb_gap_dp": 8,
+  "qsb_side_inset_dp": 30,
+  "at_a_glance_top_margin_dp": 8,
+  "at_a_glance_visible": true,
+  "at_a_glance_pinned": true,
+  "star_visible": true
+}
