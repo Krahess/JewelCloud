@@ -198,5 +198,6 @@
   "search_provider": "google",
   "default_home_screen": 0,
   "backup_enabled": false,
-  "debug_mode": false
+  "debug_mode": false,
+  "battery_saver_enabled": true
 }
