@@ -62,7 +62,7 @@
   "next_song_pill_corner_radius_dp": 28,
   "home_suggestions_visible": true,
   "home_recent_searches_visible": true,
-  "home_section_title_text_size_sp": 18,
+  "home_section_title_text_size_sp": 22,
   "home_section_gap_dp": 4,
   "home_pill_text_size_sp": 20,
   "home_header_visible": true,
