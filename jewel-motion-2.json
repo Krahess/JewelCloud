@@ -1,0 +1,278 @@
+{
+ "version": 1,
+ "generated": "2026-12-19",
+ "loops": [
+  {
+   "key": "7edd4d09147e4b61cf3f30b97157d1aa846eadf865e86b2733e23e8c871135a2",
+   "artist": "Krahess",
+   "album": "ABYSSAL PULSE",
+   "file": "jewel-motion-2/krahess-abyssal-pulse.mp4",
+   "sha256": "8e60173c09cec9b795c1af5af000debf417f1ffe2e47f5c664fc036edd426e6c",
+   "bytes": 133010
+  },
+  {
+   "key": "f692254fe86cd7d06ead8b11a29fd329e27727cb738dea4abbb202db061512ef",
+   "artist": "Run The Jewels, El-P, Killer Mike",
+   "album": "Run The Jewels 3",
+   "file": "jewel-motion-2/run-the-jewels-3.mp4",
+   "sha256": "2d7a131eb477542c3aea1dc05d865fd471f666032e3436a77da6fc27aa86c1e3",
+   "bytes": 162455
+  },
+  {
+   "key": "6ac3327d3122e77de71ee3bbfdfe75c29ee6b96014e3e0c4ba23e6644cba3c49",
+   "artist": "Run The Jewels, El-P, Killer Mike, Boots",
+   "album": "Run The Jewels 3",
+   "file": "jewel-motion-2/run-the-jewels-3.mp4",
+   "sha256": "2d7a131eb477542c3aea1dc05d865fd471f666032e3436a77da6fc27aa86c1e3",
+   "bytes": 162455
+  },
+  {
+   "key": "113d9e3e8e2fd01f57b92a7ebd5c8d674e9dd8d2576ab318a32649aec6ecd3b0",
+   "artist": "Run The Jewels, El-P, Killer Mike, Danny Brown",
+   "album": "Run The Jewels 3",
+   "file": "jewel-motion-2/run-the-jewels-3.mp4",
+   "sha256": "2d7a131eb477542c3aea1dc05d865fd471f666032e3436a77da6fc27aa86c1e3",
+   "bytes": 162455
+  },
+  {
+   "key": "ad6a8760fee2f97e70bd473a70141401922a034650310ab61348e8b51322ce89",
+   "artist": "Run The Jewels, El-P, Killer Mike, Joi",
+   "album": "Run The Jewels 3",
+   "file": "jewel-motion-2/run-the-jewels-3.mp4",
+   "sha256": "2d7a131eb477542c3aea1dc05d865fd471f666032e3436a77da6fc27aa86c1e3",
+   "bytes": 162455
+  },
+  {
+   "key": "40d6ad24b84978598f1a33c0a87d784878724ea01deb678730409cc5f7150ea3",
+   "artist": "Run The Jewels, El-P, Killer Mike, Kamasi Washington",
+   "album": "Run The Jewels 3",
+   "file": "jewel-motion-2/run-the-jewels-3.mp4",
+   "sha256": "2d7a131eb477542c3aea1dc05d865fd471f666032e3436a77da6fc27aa86c1e3",
+   "bytes": 162455
+  },
+  {
+   "key": "8062568739e51fff9af1f6ca4873090727ee1eb044ddbb63cac10d4d2a99c76c",
+   "artist": "Run The Jewels, El-P, Killer Mike, Trina",
+   "album": "Run The Jewels 3",
+   "file": "jewel-motion-2/run-the-jewels-3.mp4",
+   "sha256": "2d7a131eb477542c3aea1dc05d865fd471f666032e3436a77da6fc27aa86c1e3",
+   "bytes": 162455
+  },
+  {
+   "key": "5b939a41953c4b998e2bc8dfb8358246bcd18bb4d0ec36e40247c9ffedaef621",
+   "artist": "Run The Jewels, El-P, Killer Mike, Tunde Adebimpe",
+   "album": "Run The Jewels 3",
+   "file": "jewel-motion-2/run-the-jewels-3.mp4",
+   "sha256": "2d7a131eb477542c3aea1dc05d865fd471f666032e3436a77da6fc27aa86c1e3",
+   "bytes": 162455
+  },
+  {
+   "key": "c57a1c8196ea8f1579e07bf6dd33ba309a9b2c250477e62cfa6fba1f7cf77262",
+   "artist": "AC/DC",
+   "album": "Back In Black",
+   "file": "jewel-motion-2/back-in-black.mp4",
+   "sha256": "3728cd11b7f079450739f3326a6453ebf0c06e2843566db510e527b38543476e",
+   "bytes": 50318
+  },
+  {
+   "key": "327efb1962fcec38669b896d79ffe92798ac40528dc91934861571404cb31c3f",
+   "artist": "DC",
+   "album": "Jewel Music",
+   "file": "jewel-motion-2/back-in-black.mp4",
+   "sha256": "3728cd11b7f079450739f3326a6453ebf0c06e2843566db510e527b38543476e",
+   "bytes": 50318
+  },
+  {
+   "key": "26d7855c5727757c59bbecd71c6d164458b03eef4adbf3aec93008297ba5957a",
+   "artist": "2Pac",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "109b74a007f3ddc5e8b0cee49b397f1601be159327e8db2b92f7b14d19ced837",
+   "artist": "2Pac, Big Syke",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "a3519c32ec74a3ceef9cb901a6b87d0321029e7b721e84535e878f42904ed8c4",
+   "artist": "2Pac, Big Syke, C-PO, Danny Boy",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "e8b2fd4747d6cd19b0f14c3c19749c7c80cd54c5f3f012dec7567d2b9f682896",
+   "artist": "2Pac, Danny Boy",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "a8b336df5c9dd63b8c39dedff77d4837327df31a65864c20dc724fff695cd3d6",
+   "artist": "2Pac, Daz Dillinger, Method Man, Redman, Kurupt",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "f2f5d95a0b0fc26ffa6a318735c7badc1e43d0d374c7282f67eed348d4afa433",
+   "artist": "2Pac, Dr. Dre, Roger Troutman",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "ab4a24ae9d6caa75281f04398474b536800cb15702e8a326e4ac27fb6c853525",
+   "artist": "2Pac, E-40, Richie Rich, B-Legit, C-Bo",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "d9a82518c1ce4026e7089cedfbfb04d77a126e393c3730aad89a847ff33dc7c6",
+   "artist": "2Pac, Jewell, Storm, Outlawz",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "8a1841ede0f4ca49fbec4cfd820dbdf98285dea31f988a3cc8bb80f89ca21079",
+   "artist": "2Pac, K-Ci & JoJo",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "1736efe78534993e9608120dc4d084d077d337109c3c02b89a894105b77a075e",
+   "artist": "2Pac, Nate Dogg",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "7b9d6c14e6811dc3ad88cb0a41af2bebb971b5ab23e76d87335c031e11ed3869",
+   "artist": "2Pac, Outlaw Immortals",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "475f849641a4a124b31239edd96013465c15b7a3a37fc5c7d8ff239e07ebc29e",
+   "artist": "2Pac, Rappin' 4-Tay",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "bdbe486c7d6b97702fbd24bcdf71147491e80a02d8adb2f5b38497534170a55d",
+   "artist": "2Pac, Richie Rich",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "53c84145963ecf5a287e972a3e040ceb4a1e7621fa0c2f41af2dd790bce21a66",
+   "artist": "2Pac, Snoop Dogg",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "e561cbf082df2691e18e2f12b9a8240de06ea440c8343f8998cffbd67d43e109",
+   "artist": "2Pac, Storm, C-Bo, Outlawz, C-PO",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "d7f31c6c16ed13de953cc9394a5fa7a23a5856c54786aa8cf079af373faf16bb",
+   "artist": "2Pac, Storm, Mutah, Michel'le",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "5937899a0ece176315b3bac75316828885dbd3c7952136b3f4fbc0fb9c04252b",
+   "artist": "2Pac, Yaki Kadafi, Snoop Dogg, Nate Dogg, Fatal",
+   "album": "All Eyez On Me",
+   "file": "jewel-motion-2/all-eyez-on-me.mp4",
+   "sha256": "418e7e6dfb67abc4a41ff0a70b24d6019cf3246bd5e3acb03c579d120539532c",
+   "bytes": 83148
+  },
+  {
+   "key": "341bd29f564639390e701bd4336c662ec2b1e5bd1a309ff72e31d417d43d220e",
+   "artist": "Calle 13",
+   "album": "MultiViral",
+   "file": "jewel-motion-2/multiviral.mp4",
+   "sha256": "b7a9effdff238008fcce116258c3db1839800b79e5bdfd722da34d54655d2193",
+   "bytes": 264951
+  },
+  {
+   "key": "9d15ed4e00b20e999bacab8e97789c1d0b9aecb76b74d6f69f9c33fb46df274d",
+   "artist": "Calle 13, Biga*Ranx",
+   "album": "MultiViral",
+   "file": "jewel-motion-2/multiviral.mp4",
+   "sha256": "b7a9effdff238008fcce116258c3db1839800b79e5bdfd722da34d54655d2193",
+   "bytes": 264951
+  },
+  {
+   "key": "f61af590f2397bc71f0b1cc6d6bddb107cc44a4c34e56ba89ce5e2b7a876c2a4",
+   "artist": "Calle 13, Eduardo Galeano",
+   "album": "MultiViral",
+   "file": "jewel-motion-2/multiviral.mp4",
+   "sha256": "b7a9effdff238008fcce116258c3db1839800b79e5bdfd722da34d54655d2193",
+   "bytes": 264951
+  },
+  {
+   "key": "475be6f8f19959f208697ea5bafaa8278a09a73ea65c7abbe35a20a4e437b7f8",
+   "artist": "Calle 13, Julian Assange, Kamilya Jubran, Tom Morello",
+   "album": "MultiViral",
+   "file": "jewel-motion-2/multiviral.mp4",
+   "sha256": "b7a9effdff238008fcce116258c3db1839800b79e5bdfd722da34d54655d2193",
+   "bytes": 264951
+  },
+  {
+   "key": "d519529cacd2cb044ba0a318c0c5bb152e36481db72f866a9a62b615dc7e21b8",
+   "artist": "Calle 13, Silvio Rodríguez",
+   "album": "MultiViral",
+   "file": "jewel-motion-2/multiviral.mp4",
+   "sha256": "b7a9effdff238008fcce116258c3db1839800b79e5bdfd722da34d54655d2193",
+   "bytes": 264951
+  },
+  {
+   "key": "d0c535a4a3bd017180d3b30fa7495d0878ced52ec7fb22790f2a3bcc6d4183d7",
+   "artist": "Calle 13, Vernon Foster",
+   "album": "MultiViral",
+   "file": "jewel-motion-2/multiviral.mp4",
+   "sha256": "b7a9effdff238008fcce116258c3db1839800b79e5bdfd722da34d54655d2193",
+   "bytes": 264951
+  },
+  {
+   "key": "79ebd050f9f4db4d12d2cc2a26d3683c7b9a601048c5d758983c4f9871def76f",
+   "artist": "Canserbero",
+   "album": "Guía para la Acción",
+   "file": "jewel-motion-2/guia-para-la-accion.mp4",
+   "sha256": "66bbc94aebd502725dea2928e8333a7e55c5d26577b37f02359f2d07e4633f1d",
+   "bytes": 138665
+  }
+ ]
+}
