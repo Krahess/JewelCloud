@@ -273,6 +273,70 @@
    "file": "jewel-motion-2/guia-para-la-accion.mp4",
    "sha256": "66bbc94aebd502725dea2928e8333a7e55c5d26577b37f02359f2d07e4633f1d",
    "bytes": 138665
+  },
+  {
+   "key": "461f8edb3b984c0673aac9a076bcaf519c907be43035f889819fe7d955fdb096",
+   "artist": "Black Sabbath",
+   "album": "Paranoid",
+   "file": "jewel-motion-2/paranoid.mp4",
+   "sha256": "56a67a2b2b25d8eee7aebd8a3605fcc7c3b8c4a12276741568aab5f4487b5cf0",
+   "bytes": 209761
+  },
+  {
+   "key": "cd57500008d00838c6170ca8d3d6f670b87fafef8e8895169c250301b9750576",
+   "artist": "Daft Punk",
+   "album": "TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/tron-legacy.mp4",
+   "sha256": "957a34b043a55fdcf9aa5775079ee7d235354fb1a23f85fe0f7be7aacf8a861c",
+   "bytes": 74257
+  },
+  {
+   "key": "4f971446c91d6bae529f6c3a56f9ce866e9fad2d57d7fd0ccc3b311bf09da1ab",
+   "artist": "El-P, Killer Mike, Run The Jewels",
+   "album": "RTJ4",
+   "file": "jewel-motion-2/rtj4.mp4",
+   "sha256": "27385ef313e9592460298daeb6461e13d8f356a6cef503dbb69c2a909594b5bc",
+   "bytes": 113654
+  },
+  {
+   "key": "ae277dd19df7d3cb50ab1fffb50f6dfbdaf31956c88a4259469eb6b756079af8",
+   "artist": "El-P, Killer Mike, Run The Jewels, 2 Chainz",
+   "album": "RTJ4",
+   "file": "jewel-motion-2/rtj4.mp4",
+   "sha256": "27385ef313e9592460298daeb6461e13d8f356a6cef503dbb69c2a909594b5bc",
+   "bytes": 113654
+  },
+  {
+   "key": "d45681f40d14867d422684b2154ee7ee25424269399778c69f27b078b14e3424",
+   "artist": "El-P, Killer Mike, Run The Jewels, DJ Premier, Greg Nice",
+   "album": "RTJ4",
+   "file": "jewel-motion-2/rtj4.mp4",
+   "sha256": "27385ef313e9592460298daeb6461e13d8f356a6cef503dbb69c2a909594b5bc",
+   "bytes": 113654
+  },
+  {
+   "key": "ac8a91d6d87cb65e4ecf3f11a1e7ae6b62d571dbc0e3aaeee7191b74cba823c0",
+   "artist": "El-P, Killer Mike, Run The Jewels, Josh Homme, Mavis Staples",
+   "album": "RTJ4",
+   "file": "jewel-motion-2/rtj4.mp4",
+   "sha256": "27385ef313e9592460298daeb6461e13d8f356a6cef503dbb69c2a909594b5bc",
+   "bytes": 113654
+  },
+  {
+   "key": "53704441ae979b7bddf3fd046c5b0ab9e0d73bce929617786e140dd8f642cbb8",
+   "artist": "El-P, Killer Mike, Run The Jewels, Pharrell Williams, Zack de la Rocha",
+   "album": "RTJ4",
+   "file": "jewel-motion-2/rtj4.mp4",
+   "sha256": "27385ef313e9592460298daeb6461e13d8f356a6cef503dbb69c2a909594b5bc",
+   "bytes": 113654
+  },
+  {
+   "key": "1e008366a833e2734223422fe76dbd56e9f7629d4b0d15885568820fe7b77b61",
+   "artist": "bxkq",
+   "album": "LUZ ROJA",
+   "file": "jewel-motion-2/luz-roja.mp4",
+   "sha256": "c7239cc975a89c1dfbb25c70073b47b804b316efa9fad760bd5d25c11e8c17be",
+   "bytes": 621067
   }
  ]
 }
