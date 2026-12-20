@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "loops": [
   {
    "key": "7edd4d09147e4b61cf3f30b97157d1aa846eadf865e86b2733e23e8c871135a2",
@@ -473,6 +473,38 @@
    "file": "jewel-motion-2/el-camino.mp4",
    "sha256": "3475005903babecff2e14a0f64dc72e1d0740893ed88dfe06a6bf5841b8633be",
    "bytes": 107297
+  },
+  {
+   "key": "741ede47f873f3790e85f458216b65f30f1dbc234630d5c2ab95e8188a6b4ac4",
+   "artist": "Krahess",
+   "album": "I'm Krahess",
+   "file": "jewel-motion-2/krahess-im-krahess.mp4",
+   "sha256": "54cc35c2d6ec291a20fca4487c4435e000adb5a7748e425c69cf949b94a9b642",
+   "bytes": 638807
+  },
+  {
+   "key": "71e5108a31e7598743e2fd17824665344316103225fcb0cfb166ce9e1b45a6cc",
+   "artist": "Krahess",
+   "album": "I'm Krahess (Dark Instrumental Remix)",
+   "file": "jewel-motion-2/krahess-im-krahess.mp4",
+   "sha256": "54cc35c2d6ec291a20fca4487c4435e000adb5a7748e425c69cf949b94a9b642",
+   "bytes": 638807
+  },
+  {
+   "key": "c3948eeafba7d1dd69054606d3eb152deeccd52e073bb72987fefdf89aa4263c",
+   "artist": "SOLVANE",
+   "album": "Jewel Music",
+   "file": "jewel-motion-2/solvane-montagem-arana.mp4",
+   "sha256": "a45562f248125b1ce8694c7e45952016d006a890a56af613267d805501ac8b5a",
+   "bytes": 1042868
+  },
+  {
+   "key": "3b859561d745f898324aa6031cae326d88cddba56412256dd05d6178862f775b",
+   "artist": "SOLVANE",
+   "album": "MONTAGEM ARAÑA",
+   "file": "jewel-motion-2/solvane-montagem-arana.mp4",
+   "sha256": "a45562f248125b1ce8694c7e45952016d006a890a56af613267d805501ac8b5a",
+   "bytes": 1042868
   }
  ]
 }
