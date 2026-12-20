@@ -337,6 +337,142 @@
    "file": "jewel-motion-2/luz-roja.mp4",
    "sha256": "c7239cc975a89c1dfbb25c70073b47b804b316efa9fad760bd5d25c11e8c17be",
    "bytes": 621067
+  },
+  {
+   "key": "8d4e24d78e43002e0a042b4bbc4b5b949ccfd8193ba25595a7d9f2d8cdc0ccfe",
+   "artist": "El-P, Killer Mike, Run The Jewels, Pharrell Williams, Zack De La Rocha",
+   "album": "RTJ CU4TRO",
+   "file": "jewel-motion-2/rtj-cu4tro.mp4",
+   "sha256": "8e4f750bf45ed857c521ce54eff79e898187680d3945a5635cd77edcc26f0d81",
+   "bytes": 104653
+  },
+  {
+   "key": "a9ce9d97bb5a3784c693782df1dc8600a86085d30f233741acb5bb04874f066f",
+   "artist": "Run The Jewels",
+   "album": "RTJ CU4TRO",
+   "file": "jewel-motion-2/rtj-cu4tro.mp4",
+   "sha256": "8e4f750bf45ed857c521ce54eff79e898187680d3945a5635cd77edcc26f0d81",
+   "bytes": 104653
+  },
+  {
+   "key": "4d4637e086a69e3de2f9071bb98b5028baad49739ccb90380755460957ce2afd",
+   "artist": "Run The Jewels, Akapellah, Apache, Pawmps",
+   "album": "RTJ CU4TRO",
+   "file": "jewel-motion-2/rtj-cu4tro.mp4",
+   "sha256": "8e4f750bf45ed857c521ce54eff79e898187680d3945a5635cd77edcc26f0d81",
+   "bytes": 104653
+  },
+  {
+   "key": "3aad01a27ece6bdec27d4312bc627cd0edd5c8adaa03305b25dd5b554e1e5799",
+   "artist": "Run The Jewels, Baco Exu Do Blues",
+   "album": "RTJ CU4TRO",
+   "file": "jewel-motion-2/rtj-cu4tro.mp4",
+   "sha256": "8e4f750bf45ed857c521ce54eff79e898187680d3945a5635cd77edcc26f0d81",
+   "bytes": 104653
+  },
+  {
+   "key": "b3b74672ae0a9782bde359e4bd86be5d952c594aad77981d775d64257928299e",
+   "artist": "Run The Jewels, El Individuo, Sarah La Morena",
+   "album": "RTJ CU4TRO",
+   "file": "jewel-motion-2/rtj-cu4tro.mp4",
+   "sha256": "8e4f750bf45ed857c521ce54eff79e898187680d3945a5635cd77edcc26f0d81",
+   "bytes": 104653
+  },
+  {
+   "key": "4f1422169d8f1821cf882f4ea6a45c80ee6e22eb5de44faa8be413d923bb8e0f",
+   "artist": "Run The Jewels, Iggor Cavalera, Javier Arce, Lido Pimienta",
+   "album": "RTJ CU4TRO",
+   "file": "jewel-motion-2/rtj-cu4tro.mp4",
+   "sha256": "8e4f750bf45ed857c521ce54eff79e898187680d3945a5635cd77edcc26f0d81",
+   "bytes": 104653
+  },
+  {
+   "key": "bdeb029913201f887b17145ed4b1f8a9f9b196eb6fb90aedb7e0bf12e1b1d79e",
+   "artist": "Run The Jewels, Santa Fe Klan",
+   "album": "RTJ CU4TRO",
+   "file": "jewel-motion-2/rtj-cu4tro.mp4",
+   "sha256": "8e4f750bf45ed857c521ce54eff79e898187680d3945a5635cd77edcc26f0d81",
+   "bytes": 104653
+  },
+  {
+   "key": "d93457bed725cb8c6d0e48019b06d95b38223da6bfd022b21d4f444a3be11bd5",
+   "artist": "Health",
+   "album": "Street Fighter (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/street-fighter.mp4",
+   "sha256": "6b25a30b6fdd093a1aee109e23a53fca0d9aea3782cac9517a7110af9b8fde27",
+   "bytes": 585858
+  },
+  {
+   "key": "751feb792f534c3e3b3521dad8304fe9a93e415f3d6c1432254ef02b1c2644a6",
+   "artist": "Leo Birenberg & Zach Robinson",
+   "album": "Street Fighter (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/street-fighter.mp4",
+   "sha256": "6b25a30b6fdd093a1aee109e23a53fca0d9aea3782cac9517a7110af9b8fde27",
+   "bytes": 585858
+  },
+  {
+   "key": "12c8df078e0735774373c8d8471bc05bc5cdfa3e37fd4616f9bb86195c5506ce",
+   "artist": "Leo Birenberg & Zach Robinson, Charlie Robbins",
+   "album": "Street Fighter (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/street-fighter.mp4",
+   "sha256": "6b25a30b6fdd093a1aee109e23a53fca0d9aea3782cac9517a7110af9b8fde27",
+   "bytes": 585858
+  },
+  {
+   "key": "e75dabf82624793641fb538ad44e80394abeb8a5a1daaf711d9ef2e7ca44518d",
+   "artist": "Leo Birenberg & Zach Robinson, Charlie Robbins, Jack Gardiner, CC",
+   "album": "Street Fighter (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/street-fighter.mp4",
+   "sha256": "6b25a30b6fdd093a1aee109e23a53fca0d9aea3782cac9517a7110af9b8fde27",
+   "bytes": 585858
+  },
+  {
+   "key": "ac3906156b17c1a7da475fa37cd61790a33362693807adbc79432179102124ad",
+   "artist": "Leo Birenberg & Zach Robinson, Jemma Heigis, Myrone, Jacob Umansky",
+   "album": "Street Fighter (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/street-fighter.mp4",
+   "sha256": "6b25a30b6fdd093a1aee109e23a53fca0d9aea3782cac9517a7110af9b8fde27",
+   "bytes": 585858
+  },
+  {
+   "key": "c4d4cb36e2959348f7288ad95fdae7096744f6bb8ea241aa1a662325997c584b",
+   "artist": "Leo Birenberg & Zach Robinson, Jiaju Shen",
+   "album": "Street Fighter (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/street-fighter.mp4",
+   "sha256": "6b25a30b6fdd093a1aee109e23a53fca0d9aea3782cac9517a7110af9b8fde27",
+   "bytes": 585858
+  },
+  {
+   "key": "c20f846d5a9d04be53babf198c58483ff80c4197bb04df8db3a7ceaa50bb5bcf",
+   "artist": "Jasmine Jethwa",
+   "album": "Clayface (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/clayface.mp4",
+   "sha256": "3ba81c322f2bfb96aae58dd458bab5d30b33c4ff110174b47f92b33aca40f42d",
+   "bytes": 132342
+  },
+  {
+   "key": "99bc10e8629058cad86885d4afcf9b66de4af95aeb1a30b191cf3e01bbca98ba",
+   "artist": "Volker Bertelmann",
+   "album": "Clayface (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/clayface.mp4",
+   "sha256": "3ba81c322f2bfb96aae58dd458bab5d30b33c4ff110174b47f92b33aca40f42d",
+   "bytes": 132342
+  },
+  {
+   "key": "6c05b8d76f0ed8570d0eb58089982c09521b1a12ad33fffdfaf2c18edf16643e",
+   "artist": "The Black Keys",
+   "album": "El Camino",
+   "file": "jewel-motion-2/el-camino.mp4",
+   "sha256": "3475005903babecff2e14a0f64dc72e1d0740893ed88dfe06a6bf5841b8633be",
+   "bytes": 107297
+  },
+  {
+   "key": "ab167a47f0ac0e2da63ebc0e81b587ccad9439f62f876caf05138b87e3128581",
+   "artist": "The Black Keys",
+   "album": "El Camino (2021 Remaster)",
+   "file": "jewel-motion-2/el-camino.mp4",
+   "sha256": "3475005903babecff2e14a0f64dc72e1d0740893ed88dfe06a6bf5841b8633be",
+   "bytes": 107297
   }
  ]
 }
