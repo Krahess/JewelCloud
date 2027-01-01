@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-20",
+ "generated": "2027-01-01",
  "loops": [
   {
    "key": "7edd4d09147e4b61cf3f30b97157d1aa846eadf865e86b2733e23e8c871135a2",
@@ -505,6 +505,38 @@
    "file": "jewel-motion-2/solvane-montagem-arana.mp4",
    "sha256": "a45562f248125b1ce8694c7e45952016d006a890a56af613267d805501ac8b5a",
    "bytes": 1042868
+  },
+  {
+   "key": "2f7f498db53e4081d13576f1b3baf27d5a10cf49499f58a652b9e878efca41d7",
+   "artist": "Krahess",
+   "album": "ABYSSAL RESONANCE",
+   "file": "jewel-motion-2/krahess-abyssal-resonance.mp4",
+   "sha256": "cc6dbd9752b8f1ab14b2185ffba91bcf7ffc85d01288c9ae44593ecca517085d",
+   "bytes": 343436
+  },
+  {
+   "key": "a4ac7fb68449a706f4f564628ce5eb38899ee7b9f5f2986adb54b66db4756eda",
+   "artist": "Krahess",
+   "album": "ABYSSAL SURGE",
+   "file": "jewel-motion-2/krahess-abyssal-surge.mp4",
+   "sha256": "892ef10e63e46015de87786437245d34809ea8074bacc7901e4ce39af63ebbc5",
+   "bytes": 389029
+  },
+  {
+   "key": "c786ba963fe831d19848e18610a2704af2588657f2a20114eabd23831bdce974",
+   "artist": "Krahess",
+   "album": "DARK DEPTHS",
+   "file": "jewel-motion-2/krahess-dark-depths.mp4",
+   "sha256": "9be28838dda04dbea22e5f6b56b7331b1765fd2fcacafe53b1cc38c3818bb66e",
+   "bytes": 43122
+  },
+  {
+   "key": "ca32a38b00dd062a3074743c08189236132d0a0a9f3598e8a197ff99614626d3",
+   "artist": "Krahess",
+   "album": "NOCTURNAL",
+   "file": "jewel-motion-2/krahess-nocturnal.mp4",
+   "sha256": "3caf8b231a6522e25889e87f528fefb7b870871514648c4cda3392852c81b33f",
+   "bytes": 106175
   }
  ]
 }
