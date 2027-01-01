@@ -537,6 +537,38 @@
    "file": "jewel-motion-2/krahess-nocturnal.mp4",
    "sha256": "3caf8b231a6522e25889e87f528fefb7b870871514648c4cda3392852c81b33f",
    "bytes": 106175
+  },
+  {
+   "key": "0975f7b68a3e034ec6989d9f37c4535a2fbe81dfc1c3ca25a05e062bb69d3ef2",
+   "artist": "Nine Inch Nails",
+   "album": "TRON: Ares (Original Motion Picture Soundtrack)",
+   "file": "jewel-motion-2/tron-ares.mp4",
+   "sha256": "adf58dfad4bdac46507774ec13c62d894826d0d3e819eb06ea3245085e465f1f",
+   "bytes": 39055
+  },
+  {
+   "key": "09a1cf837d0c4d400295cfc388882bf1ce536a50372d113082b9d620160a1e64",
+   "artist": "Imagine Dragons",
+   "album": "Mercury - Acts 1 & 2",
+   "file": "jewel-motion-2/mercury-acts-1-2.mp4",
+   "sha256": "4986bf2dc4519ae16ba97fc562a12ad5f4f1738bb55dfab5c8793a89e2e7cd54",
+   "bytes": 67899
+  },
+  {
+   "key": "da659df7b3b85abf7e495674e269b63cbcc176a5fd2f6c06d7c259ce53a0e1d9",
+   "artist": "Imagine Dragons, Cory Henry",
+   "album": "Mercury - Acts 1 & 2",
+   "file": "jewel-motion-2/mercury-acts-1-2.mp4",
+   "sha256": "4986bf2dc4519ae16ba97fc562a12ad5f4f1738bb55dfab5c8793a89e2e7cd54",
+   "bytes": 67899
+  },
+  {
+   "key": "6dae928f366c3601865b35f200dbbacbbc39415d7706eac6d80522ed11b31362",
+   "artist": "Imagine Dragons, JID, Arcane, League Of Legends",
+   "album": "Mercury - Acts 1 & 2",
+   "file": "jewel-motion-2/mercury-acts-1-2.mp4",
+   "sha256": "4986bf2dc4519ae16ba97fc562a12ad5f4f1738bb55dfab5c8793a89e2e7cd54",
+   "bytes": 67899
   }
  ]
 }
